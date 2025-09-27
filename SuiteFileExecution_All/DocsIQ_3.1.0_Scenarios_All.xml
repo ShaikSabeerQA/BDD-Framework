@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EPIQ310 DocsIQ - Regression Suite">
+
+	<suite-files>
+
+		<suite-file
+			path="SuiteFileExecution_1/DocsIQ_3.1.0_Scenarios_1.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_2/DocsIQ_3.1.0_Scenarios_2.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_3/DocsIQ_3.1.0_Scenarios_3.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_4/DocsIQ_3.1.0_Scenarios_4.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_5/DocsIQ_3.1.0_Scenarios_5.xml"></suite-file>
+
+	</suite-files>
+
+</suite>

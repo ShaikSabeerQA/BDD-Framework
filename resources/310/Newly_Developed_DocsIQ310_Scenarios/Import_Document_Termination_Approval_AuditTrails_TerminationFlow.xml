@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Import_Document_Termination_Approval_AuditTrails_TerminationFlow">
+  <test thread-count="5" name="Import_Document_Termination_Approval_AuditTrails_TerminationFlow">
+    <classes>
+      <class name="com.Automation.Testcases.epiq310.Import_Document_Termination_Approval_AuditTrails_TerminationFlow"/>
+    </classes>
+  </test> <!-- Import_Document_Termination_Approval_AuditTrails_TerminationFlow -->
+</suite> <!-- Import_Document_Termination_Approval_AuditTrails_TerminationFlow -->

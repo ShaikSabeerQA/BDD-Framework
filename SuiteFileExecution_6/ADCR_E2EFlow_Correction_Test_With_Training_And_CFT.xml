@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ADCR_E2EFlow_Correction_Test_With_Training_And_CFT">
+  <test thread-count="5" name="ADCR_E2EFlow_Correction_Test_With_Training_And_CFT">
+    <classes>
+      <class name="com.Automation.Testcases.epiq310.ADCR_Flows.ADCR_E2EFlow_Correction_Test_With_Training_And_CFT"/>
+    </classes>
+  </test> <!-- ADCR_E2EFlow_Correction_Test_With_Training_And_CFT -->
+</suite> <!-- ADCR_E2EFlow_Correction_Test_With_Training_And_CFT -->

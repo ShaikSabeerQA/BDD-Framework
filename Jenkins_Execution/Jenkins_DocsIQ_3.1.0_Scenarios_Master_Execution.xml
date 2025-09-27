@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EPIQ310 DocsIQ - Regression Suite">
+
+	<suite-files>
+		<suite-file
+			path="Jenkins_Execution/Verify_Import_Reg_Return_ReInit_Approve.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/Import_Document_Termination_Approval_AuditTrails_TerminationFlow.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/Verift_Import_Troubleshoot_Reg_Init_Return_ReInit_Appr_AT.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/WorkTransfer.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/InitialDocumentFlowDocsIQ310V_TC.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/verificationofDocumentReturnRegistrationInitiationAuditTrailsandPrint.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/RevisionDocumentFlowTestDocsIQ310V_TC.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/CorrectionDocumentFlowTestDocsIQ310V_TC.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/DocumentTransfer_Registration_Approval_AuditTrails_310V.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/ImportdocumentRevisionFlow.xml"></suite-file>
+		<suite-file
+			path="Jenkins_Execution/ImportdocumentCorrectionFlow.xml"></suite-file>
+	</suite-files>
+
+</suite>

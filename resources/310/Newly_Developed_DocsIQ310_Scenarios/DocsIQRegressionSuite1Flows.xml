@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EPIQ310 DocsIQ - Regression Suite">
+
+	<suite-files>
+
+		<!--Main Scenarios Initial, Revision and Correctio Flows-->
+		<suite-file
+			path="resources/310/Newly_Developed_DocsIQ310_Scenarios/CorrectionDocumentFlowWithCFTDocsIQ310V_TC.xml"></suite-file>
+			<suite-file
+			path="./resources/310/Newly_Developed_DocsIQ310_Scenarios/DocumentStatusChangeAllStagesFlow_TC.xml"></suite-file>
+			
+			<suite-file
+			path="./resources/310/Newly_Developed_DocsIQ310_Scenarios/verificationofDocumentReturnRegistrationInitiationAuditTrailsandPrint.xml"></suite-file>
+
+
+		<suite-file
+			path="resources/310/Newly_Developed_DocsIQ310_Scenarios/InitialDocumentFlowDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="./resources/310/Newly_Developed_DocsIQ310_Scenarios/RevisionDocumentFlowTestDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="resources/310/Newly_Developed_DocsIQ310_Scenarios/InitialDocumentFlowWithCFTDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="resources/310/Newly_Developed_DocsIQ310_Scenarios/RevisionDocumentFlowTestWithCFTDocsIQ310V_TC.xml"></suite-file>
+                <suite-file
+			path="./resources/310/Newly_Developed_DocsIQ310_Scenarios/DocumentTransfer_Registration_Approval_AuditTrails_310V.xml"></suite-file>
+
+		<suite-file
+			path="./resources/310/Newly_Developed_DocsIQ310_Scenarios/DocumentTransfer_Modification_Approval_AuditTrails_310V.xml"></suite-file>
+
+
+	</suite-files>
+
+</suite>

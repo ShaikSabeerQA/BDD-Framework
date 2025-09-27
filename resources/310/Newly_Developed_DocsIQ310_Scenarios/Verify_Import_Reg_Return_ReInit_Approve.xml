@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Verify_Import_Reg_Return_ReInit_Approve">
+  <test thread-count="5" name="Verify_Import_Reg_Return_ReInit_Approve">
+    <classes>
+      <class name="com.Automation.Testcases.epiq310.Verify_Import_Reg_Return_ReInit_Approve"/>
+    </classes>
+  </test> <!-- Verify_Import_Reg_Return_ReInit_Approve -->
+</suite> <!-- Verify_Import_Reg_Return_ReInit_Approve -->

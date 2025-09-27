@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="Doc50MB_Upload_Completeaudittrails">
+		<classes>
+			<class
+				name="com.Automation.Testcases.epiq310.VerificationOf50MBDocumentPreviewatView_PrintAt310_TestCase" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

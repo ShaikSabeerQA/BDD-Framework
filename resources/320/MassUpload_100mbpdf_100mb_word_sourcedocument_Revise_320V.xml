@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="MassUpload_100mbpdf_100mb_word_sourcedocument_Revise_320V">
+		<classes>
+			<class
+				name="com.Automation.Testcases.epiq320.MassUpload_100mbpdf_100mb_word_sourcedocument_Revise_320V" />
+		</classes>
+	</test> <!--Test -->
+</suite> <!--Suite -->

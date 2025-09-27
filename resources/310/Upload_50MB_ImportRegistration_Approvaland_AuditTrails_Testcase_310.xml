@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5"
+		name="Upload_50MB_ImportRegistration_Approvaland_AuditTrails_Testcase_310">
+		<classes>
+			<class
+				name="com.Automation.Testcases.epiq310.Upload50mb_Import_Registration_Initiation_Approve_AuditTrails" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Item Suite">
+	<suite-files>
+		<suite-file
+			path="resources/320/ImportRegistration_Approvaland_AuditTrails_Testcase.xml"></suite-file>
+		<suite-file
+			path="resources/320/Import_Throubleshoot_Approval_AudiTrails_TestCase.xml"></suite-file>
+		<suite-file
+			path="resources/320/Import_Document_Termination_Approval_AuditTrails_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/Document_Preparation_Request_Approval_AuditTrails_320.xml"></suite-file>
+		<suite-file
+			path="resources/320/Preview_100MB_Uploaded_Parent_Reference_Documents_Different_Stages_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/DocumentPreparationRequest_Preparation_Publish_WithApproval_TestCase320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/Uploading_Word_Or_Pdf_Document_At_GenericTemplate_Test.xml"></suite-file>
+		<suite-file
+			path="resources/320/DocumentTransfer_Registration_Approval_AuditTrails_TestCase_320Ver.xml"></suite-file>
+		<suite-file path="resources/320/Doc100MBUpload_Completeaudittrails.xml"></suite-file>
+		<suite-file path="resources/320/ReprintRequest_Flow_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/VerificationOf100MBDocumentPreviewatView_PrintAt320_TestCase.xml"></suite-file>
+		<suite-file
+			path="resources/320/Document_Preparation_Request_Approval_AuditTrails_Newflow.xml"></suite-file>
+		<suite-file
+			path="resources/320/WorkTransferalongwithauditTrails_Testcase_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/Reimportation_Terminated_Documents_withUniqueCodes_Audit_Trails_320V.xml"></suite-file>
+		<suite-file path="resources/320/DocumentDownLoadList_test.xml"></suite-file>
+		<suite-file
+			path="resources/320/Upload_100MB_word_pdf_document_at_import_troubleshoot_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/ImportRegistrationof_50MB_100MB_Approvaland_AuditTrails_Testcase.xml"></suite-file>
+		<suite-file
+			path="resources/320/RevisionImport_50MBpdf_100MB_worddocument_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/Upload_100MBword_pdf_document_import_and_its_impacts320.xml"></suite-file>
+		<suite-file
+			path="resources/320/Download_100MB_Document_document_download_list_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/ReprintRequest_EToE_NewFlow_320_100mb.xml"></suite-file>
+		<suite-file
+			path="resources/320/Upload_100MB_document_REVISION_flow_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/Upload320_100MBDocumentatPrintFlow_TestCase.xml"></suite-file>
+		<suite-file
+			path="resources/320/Upload_100MB_document_at_correction_flow_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/MassUpload_100mbpdf_100mb_word_sourcedocument_Revise_320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/MassUpload_Revision_DocumentPReques_TO_Print_TestCase320V.xml"></suite-file>
+		<suite-file
+			path="resources/320/Upload100MB_DocPreparationRegApprvalAuditTrails_TestCase.xml"></suite-file>
+		<suite-file
+			path="resources/320/VerifyFlowOfDepartmentUserMappingDocumentRepositoryDocumentTypeMappingDocumentAuthorizationWithAuditTrails_TC.xml"></suite-file>
+		<suite-file
+			path="resources/320/VerificationOfUpload100MBDocumentAtADCRFlow_TC.xml"></suite-file>
+	</suite-files>
+</suite>
+
+

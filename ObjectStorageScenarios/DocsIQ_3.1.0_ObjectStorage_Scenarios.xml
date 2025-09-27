@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EPIQ310 DocsIQ - Regression Suite">
+
+	<suite-files>
+
+		<suite-file
+			path="SuiteFileExecution_1/Verify_Import_Reg_Return_ReInit_Approve.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_2/Verift_Import_Troubleshoot_Reg_Init_Return_ReInit_Appr_AT.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_1/InitialDocumentFlowDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_2/RevisionDocumentFlowTestDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_3/CorrectionDocumentFlowTestDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_1/WorkTransfer.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_2/verificationofDocumentReturnRegistrationInitiationAuditTrailsandPrint.xml"></suite-file>
+		<suite-file
+			path="SuiteFileExecution_4/DocumentTransfer_Registration_Approval_AuditTrails_310V.xml"></suite-file>
+	</suite-files>
+
+</suite>

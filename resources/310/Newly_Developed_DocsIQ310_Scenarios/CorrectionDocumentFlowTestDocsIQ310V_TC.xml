@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CorrectionDocumentFlowTestDocsIQ310V_TC">
+  <test thread-count="5" name="CorrectionDocumentFlowTestDocsIQ310V_TC">
+    <classes>
+      <class name="com.Automation.Testcases.epiq310.CorrectionDocumentFlowTestDocsIQ310V_TC"/>
+    </classes>
+  </test> <!-- CorrectionDocumentFlowTestDocsIQ310V_TC -->
+</suite> <!-- CorrectionDocumentFlowTestDocsIQ310V_TC -->

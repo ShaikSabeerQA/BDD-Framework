@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EPIQ310 DocsIQ - Regression Suite">
+
+	<suite-files>
+
+		<suite-file
+			path="SuiteFileExecution_3/CorrectionDocumentFlowTestDocsIQ310V_TC.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_3/Extension_Of_Review_Date_Test.xml"></suite-file>
+
+		<suite-file
+			path="SuiteFileExecution_3/Import_Document_Termination_Approval_AuditTrails_TerminationFlow.xml"></suite-file>
+
+	</suite-files>
+
+</suite>

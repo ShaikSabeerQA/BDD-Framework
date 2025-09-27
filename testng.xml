@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Item Suite">
+	<test name="Document transafer">
+		<classes>
+			<class
+				name="com.Automation.Testcases.epiq310.DocumentTransfer_Registration_Approval_AuditTrails_310V">
+				<methods>
+					<include
+						name="PreparationRequest_Registration_Initaition_310">
+					</include>
+					<include
+						name="PreparationRequest_Registration_Approve_AuditTrails_310">
+					</include>
+				</methods>
+			</class>
+		</classes>
+	</test>
+</suite>

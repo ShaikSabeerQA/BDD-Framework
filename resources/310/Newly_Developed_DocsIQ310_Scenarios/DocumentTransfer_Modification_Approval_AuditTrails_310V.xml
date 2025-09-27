@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DocumentTransfer_Modification_Approval_AuditTrails_310V">
+  <test thread-count="5" name="DocumentTransfer_Modification_Approval_AuditTrails_310V">
+    <classes>
+      <class name="com.Automation.Testcases.epiq310.DocumentTransfer_Modification_Approval_AuditTrails_310V"/>
+    </classes>
+  </test> <!-- DocumentTransfer_Modification_Approval_AuditTrails_310V -->
+</suite> <!-- DocumentTransfer_Modification_Approval_AuditTrails_310V -->
